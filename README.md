@@ -1,5 +1,7 @@
 # Site web TKD Team Ying Sheng
 
+En ligne : https://jjponciano.github.io/tkd-team-ying-sheng/ (GitHub Pages, branche `main`, dossier racine). Chaque push sur `main` met le site à jour en une à deux minutes.
+
 Site statique bilingue (allemand par défaut, anglais via le drapeau), sans framework ni étape de build. Il suffit de déposer ces fichiers chez un hébergeur de pages statiques.
 
 ```
